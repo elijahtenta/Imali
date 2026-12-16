@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Imali",
+    "slug": "imali",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "imali",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#07130f", "foregroundImage": "./assets/images/icon.png" },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "output": "server", "favicon": "./assets/images/favicon.png" },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", { "backgroundColor": "#07130f", "image": "./assets/images/logo-tile.png", "imageWidth": 96 }]
+    ],
+    "experiments": { "reactCompiler": true }
+  }
+}

@@ -1,0 +1,466 @@
+{
+ "source": "https://robinhood.com/us/en/support/articles/coin-availability/",
+ "readOn": "2026-12-16",
+ "coins": [
+  {
+   "name": "Bitcoin",
+   "ticker": "BTC",
+   "inApp": true
+  },
+  {
+   "name": "Ethereum",
+   "ticker": "ETH",
+   "inApp": true
+  },
+  {
+   "name": "Dogecoin",
+   "ticker": "DOGE",
+   "inApp": true
+  },
+  {
+   "name": "Litecoin",
+   "ticker": "LTC",
+   "inApp": true
+  },
+  {
+   "name": "Shiba Inu",
+   "ticker": "SHIB",
+   "inApp": true
+  },
+  {
+   "name": "0x Protocol",
+   "ticker": "ZRX",
+   "inApp": true
+  },
+  {
+   "name": "Aave",
+   "ticker": "AAVE",
+   "inApp": true
+  },
+  {
+   "name": "Aerodrome Finance",
+   "ticker": "AERO",
+   "inApp": true
+  },
+  {
+   "name": "Algorand",
+   "ticker": "ALGO",
+   "inApp": true
+  },
+  {
+   "name": "Arbitrum",
+   "ticker": "ARB",
+   "inApp": true
+  },
+  {
+   "name": "Artificial Superintelligence Alliance",
+   "ticker": "FET",
+   "inApp": true
+  },
+  {
+   "name": "Aster",
+   "ticker": "ASTER",
+   "inApp": true
+  },
+  {
+   "name": "Avalanche",
+   "ticker": "AVAX",
+   "inApp": true
+  },
+  {
+   "name": "Avantis",
+   "ticker": "AVNT",
+   "inApp": true
+  },
+  {
+   "name": "Axie Infinity",
+   "ticker": "AXS",
+   "inApp": true
+  },
+  {
+   "name": "Basic Attention Token",
+   "ticker": "BAT",
+   "inApp": true
+  },
+  {
+   "name": "Billions Network",
+   "ticker": "BILL",
+   "inApp": true
+  },
+  {
+   "name": "Bio Protocol",
+   "ticker": "BIO",
+   "inApp": true
+  },
+  {
+   "name": "Bitcoin Cash",
+   "ticker": "BCH",
+   "inApp": true
+  },
+  {
+   "name": "BNB",
+   "ticker": "BNB",
+   "inApp": true
+  },
+  {
+   "name": "BONK",
+   "ticker": "BONK",
+   "inApp": true
+  },
+  {
+   "name": "Canton Coin",
+   "ticker": "CC",
+   "inApp": true
+  },
+  {
+   "name": "Cardano",
+   "ticker": "ADA",
+   "inApp": true
+  },
+  {
+   "name": "Cash Cat",
+   "ticker": "CASHCAT",
+   "inApp": true
+  },
+  {
+   "name": "cat in a dogs world",
+   "ticker": "MEW",
+   "inApp": true
+  },
+  {
+   "name": "Chainlink",
+   "ticker": "LINK",
+   "inApp": true
+  },
+  {
+   "name": "Compound",
+   "ticker": "COMP",
+   "inApp": true
+  },
+  {
+   "name": "Cosmos",
+   "ticker": "ATOM",
+   "inApp": true
+  },
+  {
+   "name": "Curve DAO",
+   "ticker": "CRV",
+   "inApp": true
+  },
+  {
+   "name": "Dogwifhat",
+   "ticker": "WIF",
+   "inApp": true
+  },
+  {
+   "name": "EigenCloud",
+   "ticker": "EIGEN",
+   "inApp": true
+  },
+  {
+   "name": "Ethena",
+   "ticker": "ENA",
+   "inApp": true
+  },
+  {
+   "name": "Ethereum Classic",
+   "ticker": "ETC",
+   "inApp": true
+  },
+  {
+   "name": "Flare",
+   "ticker": "FLR",
+   "inApp": true
+  },
+  {
+   "name": "Floki",
+   "ticker": "FLOKI",
+   "inApp": true
+  },
+  {
+   "name": "Global Dollar",
+   "ticker": "USDG",
+   "inApp": true
+  },
+  {
+   "name": "Gram",
+   "ticker": "GRAM",
+   "inApp": true
+  },
+  {
+   "name": "Hedera",
+   "ticker": "HBAR",
+   "inApp": true
+  },
+  {
+   "name": "Hyperliquid",
+   "ticker": "HYPE",
+   "inApp": true
+  },
+  {
+   "name": "Immutable",
+   "ticker": "IMX",
+   "inApp": true
+  },
+  {
+   "name": "Injective",
+   "ticker": "INJ",
+   "inApp": true
+  },
+  {
+   "name": "Jito",
+   "ticker": "JTO",
+   "inApp": true
+  },
+  {
+   "name": "LayerZero",
+   "ticker": "ZRO",
+   "inApp": true
+  },
+  {
+   "name": "Lido DAO",
+   "ticker": "LDO",
+   "inApp": true
+  },
+  {
+   "name": "Lighter",
+   "ticker": "LIT",
+   "inApp": true
+  },
+  {
+   "name": "Mantle",
+   "ticker": "MNT",
+   "inApp": true
+  },
+  {
+   "name": "Maple Finance",
+   "ticker": "SYRUP",
+   "inApp": true
+  },
+  {
+   "name": "MegaETH",
+   "ticker": "MEGA",
+   "inApp": true
+  },
+  {
+   "name": "Monad",
+   "ticker": "MON",
+   "inApp": true
+  },
+  {
+   "name": "Moo Deng",
+   "ticker": "MOODENG",
+   "inApp": true
+  },
+  {
+   "name": "Morpho",
+   "ticker": "MORPHO",
+   "inApp": true
+  },
+  {
+   "name": "NEAR Protocol",
+   "ticker": "NEAR",
+   "inApp": true
+  },
+  {
+   "name": "OFFICIAL TRUMP",
+   "ticker": "TRUMP",
+   "inApp": true
+  },
+  {
+   "name": "Ondo",
+   "ticker": "ONDO",
+   "inApp": true
+  },
+  {
+   "name": "Onyxcoin",
+   "ticker": "XCN",
+   "inApp": true
+  },
+  {
+   "name": "Optimism",
+   "ticker": "OP",
+   "inApp": true
+  },
+  {
+   "name": "Orca",
+   "ticker": "ORCA",
+   "inApp": true
+  },
+  {
+   "name": "Pax Gold",
+   "ticker": "PAXG",
+   "inApp": true
+  },
+  {
+   "name": "Peanut the Squirrel",
+   "ticker": "PNUT",
+   "inApp": true
+  },
+  {
+   "name": "Pepecoin",
+   "ticker": "PEPE",
+   "inApp": true
+  },
+  {
+   "name": "Plasma",
+   "ticker": "XPL",
+   "inApp": true
+  },
+  {
+   "name": "Polkadot",
+   "ticker": "DOT",
+   "inApp": true
+  },
+  {
+   "name": "Pons",
+   "ticker": "PONS",
+   "inApp": true
+  },
+  {
+   "name": "Popcat",
+   "ticker": "POPCAT",
+   "inApp": true
+  },
+  {
+   "name": "Pudgy Penguins",
+   "ticker": "PENGU",
+   "inApp": true
+  },
+  {
+   "name": "Pyth Network",
+   "ticker": "PYTH",
+   "inApp": true
+  },
+  {
+   "name": "Quant",
+   "ticker": "QNT",
+   "inApp": true
+  },
+  {
+   "name": "Raydium",
+   "ticker": "RAY",
+   "inApp": true
+  },
+  {
+   "name": "RE",
+   "ticker": "RE",
+   "inApp": true
+  },
+  {
+   "name": "Render",
+   "ticker": "RENDER",
+   "inApp": true
+  },
+  {
+   "name": "Seeker",
+   "ticker": "SKR",
+   "inApp": true
+  },
+  {
+   "name": "SEI",
+   "ticker": "SEI",
+   "inApp": true
+  },
+  {
+   "name": "Sentient",
+   "ticker": "SENT",
+   "inApp": true
+  },
+  {
+   "name": "Sky",
+   "ticker": "SKY",
+   "inApp": true
+  },
+  {
+   "name": "Solana",
+   "ticker": "SOL",
+   "inApp": true
+  },
+  {
+   "name": "Starknet",
+   "ticker": "STRK",
+   "inApp": true
+  },
+  {
+   "name": "SUI",
+   "ticker": "SUI",
+   "inApp": true
+  },
+  {
+   "name": "Stellar Lumens",
+   "ticker": "XLM",
+   "inApp": true
+  },
+  {
+   "name": "Synthetix",
+   "ticker": "SNX",
+   "inApp": true
+  },
+  {
+   "name": "Tezos",
+   "ticker": "XTZ",
+   "inApp": true
+  },
+  {
+   "name": "The Graph",
+   "ticker": "GRT",
+   "inApp": true
+  },
+  {
+   "name": "Uniswap",
+   "ticker": "UNI",
+   "inApp": true
+  },
+  {
+   "name": "USD Coin",
+   "ticker": "USDC",
+   "inApp": true
+  },
+  {
+   "name": "USD.AI",
+   "ticker": "CHIP",
+   "inApp": true
+  },
+  {
+   "name": "Venice Token",
+   "ticker": "VVV",
+   "inApp": true
+  },
+  {
+   "name": "Virtuals Protocol",
+   "ticker": "VIRTUAL",
+   "inApp": true
+  },
+  {
+   "name": "World Liberty Financial",
+   "ticker": "WLFI",
+   "inApp": true
+  },
+  {
+   "name": "Worldcoin",
+   "ticker": "WLD",
+   "inApp": true
+  },
+  {
+   "name": "XDC Network",
+   "ticker": "XDC",
+   "inApp": true
+  },
+  {
+   "name": "XRP",
+   "ticker": "XRP",
+   "inApp": true
+  },
+  {
+   "name": "Zcash",
+   "ticker": "ZEC",
+   "inApp": true
+  },
+  {
+   "name": "Zora",
+   "ticker": "ZORA",
+   "inApp": true
+  }
+ ]
+}
