@@ -3,9 +3,9 @@
 Crypto suggestions for trading by hand on Robinhood. Imali reads two things and speaks up only
 when they agree:
 
-- **Candl's signal** for a coin (the Candl app in `~/candl`), and Candl's own verdict on it.
+- **Candl's signal** for a coin (the [Candl](https://github.com/elijahtenta/Candl) app), and Candl's own verdict on it.
 - **Order flow** for that coin: what is being bought against what is being sold right now, worked
-  out with the engine from the Bitcoin order flow app (`~/btc-order-flow`, `flow-core.js`, copied
+  out with the engine from the Bitcoin order flow app ([Flo](https://github.com/elijahtenta/Flo), `flow-core.js`, copied
   here unchanged). That app follows Bitcoin only; Imali applies its method to the other coins.
 
 When Candl says "everything agrees" and the last 15 minutes of order flow lean the same way,
@@ -33,7 +33,7 @@ password, and has no code that places, changes or cancels a trade. Saying yes re
 
 ## Running
 
-Candl must be running (`~/candl/backend/run.sh`). Then:
+Candl must be running (`backend/run.sh` in the Candl project). Then:
 
 ```
 npx expo start --tunnel --port 8087
