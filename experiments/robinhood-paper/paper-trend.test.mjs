@@ -21,3 +21,17 @@ test('suspicious spreads suppress new fills and missing days fail',()=>{
  assert.throws(()=>simulate(rows.filter((_,i)=>i!==5),{days:3}),/consecutive/);
  assert.throws(()=>simulate(rows,{days:3,extraBps:-1}),/configuration/);
 });
+
+test('caps entries to a quarter of cash by default',()=>{
+ const r=simulate(make(prices),{days:3,extraBps:0,maxSpreadBps:500});
+ assert.equal(r.trades[0].spent,2500);
+ assert.ok(r.end>9000);
+});
+test('blocked exit retries next day without selling at a made-up fill',()=>{
+ const rows=make(prices);
+ rows[11]={...rows[11],bid:8,ask:11};
+ const r=simulate(rows,{days:3,extraBps:0,maxSpreadBps:500});
+ assert.deepEqual(r.skipped,[{date:'2026-01-12',reason:'spread cap',side:'SELL',retry:true}]);
+ assert.equal(r.trades[1].date,'2026-01-13');
+ assert.equal(r.trades[1].netPrice,9.9);
+});
